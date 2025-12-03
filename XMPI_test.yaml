@@ -1,0 +1,26 @@
+systems:
+  basedir: "/data/staff/tomograms/users/zhehu/Hexplane_phase1/results"
+  ckpt: "/data/staff/tomograms/users/zhehu/Hexplane_phase1/results/results/3ball_20x10x[0,3,5]-20231120-160440/3ball_20x10x[0,3,5].th"
+
+
+model:
+  upsampling_type: unaligned
+  upsample_list: [3000, 6000, 9000]
+  update_emptymask_list: [4000, 8000, 10000]
+
+
+data:
+  # datadir: "/data/staff/tomograms/users/zhehu/pixelnerf/dataset/bouncing_ball_diff.npy"
+  datadir: "/data/staff/tomograms/users/zhehu/pixelnerf/dataset/bouncing_3ball_diff_20x10x7.npy"
+
+  idx: [0,3,5]
+  num_angles: 180
+  
+  scene_bbox_min: [-1.0, -1.0, -1.0]
+  scene_bbox_max: [1.0, 1.0, 1.0]
+  downsample: 1.0
+
+render_only: True
+render_test: True
+
+expname: 3cubic_20x10x2

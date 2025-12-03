@@ -1,0 +1,24 @@
+systems:
+  basedir: "/data/staff/tomograms/users/zhehu/Hex_3DTa/results" #path_to_your_folder
+
+model:
+  upsampling_type: unaligned
+  upsample_list: [2000, 4000, 5000]
+  update_emptymask_list: [4000, 8000, 10000]
+  probe: 'multi'
+  probe_path: '/data/staff/tomograms/users/zhehu/dataset/probe.npy'#path_to_the_probe
+
+
+data:
+  datadir: "/data/staff/tomograms/users/zhehu/dataset/Ta_chart_500.npy" #path_to_the_dataset
+  idx: [0]
+  num_angles: 180
+
+  scene_bbox_min: [-1.0, -1.0, -1.0]
+  scene_bbox_max: [1.0, 1.0, 1.0]
+  downsample: 1.0
+
+
+render_test: True
+render_path: False
+expname: Ta
