@@ -1,6 +1,7 @@
 # X-Hexplane for CDI
 
-If you have any questions, please feel free to email me at zhe.hu@sljus.lu.se
+If you have any questions, please feel free to email me at zhe.hu@sljus.lu.se.
+
 # Environment Setup
 ```
     # create conda environment
@@ -30,7 +31,10 @@ Or
 ```
 python main.py config=XMPI_test.yaml systems.ckpt="checkpoint/path" render_only=True
 ```
+ ## Citing
 
+If you use this code, please cite the Zenodo release:
+https://doi.org/10.5281/zenodo.18031787
 
 
 
